@@ -1,0 +1,56 @@
+ [API-STREAMING] Получен запрос к 9-этапной нейросемантической цепочке
+📊 [API-STREAMING] Body: {
+  message: 'здравствуй',
+  sessionId: '42',
+  forceSemantic: true,
+  imageUrl: null
+}
+🧠 [API-STREAMING] Обрабатываем сообщение: "здравствуй" для сессии 42
+🧠 [9-STAGE-CHAIN] Запускаем полную 9-этапную семантическую цепочку...
+🔍 [DEBUG] Входящий запрос - message: здравствуй
+🔍 [DEBUG] Входящий запрос - sessionId: 42
+🔍 [DEBUG] Загружаем conversation-engine.cjs...
+♻️ [GLOBAL-CONVERSATION] Возвращаем кэшированный Conversation Engine
+🚫 [STREAMING] Инициализация заблокирована в streaming routes
+🔍 [DEBUG] conversation-engine загружен успешно
+🔍 [9-STAGE-CHAIN] Запускаем executeFullSemanticChain...
+🧠🔗 ЗАПУСК АДАПТИВНОЙ СЕМАНТИЧЕСКОЙ ЦЕПОЧКИ
+📝 Input: "здравствуй..."
+🔍 [DEBUG] executeFullSemanticChain вызвана, начинаем инициализацию...
+🔍 [DEBUG] cleanInput определен: здравствуй
+🚫 [NO-TEMPLATES] Все готовые ответы и шаблоны отключены - только реальная генерация
+🎯 ЭТАП 0: Адаптивный анализ типа запроса...
+🎯 [ADAPTIVE] Анализируем запрос: "здравствуй..." (10 символов)
+🎯 [ADAPTIVE] Определен тип: simple_greeting, совпадения: [здравствуй]
+⚙️ [ADAPTIVE] Создаем конфигурацию для типа: simple_greeting
+⚙️ [ADAPTIVE] Конфигурация: tokens=4, temp=0.3
+🎯 ЭТАП 0: Определен тип "simple_greeting", стратегия: conversational
+🎯 ЭТАП 0: Целевые токены: 4 (2-6)
+🔍 ЭТАП 1: Semantic Analyzer - анализ намерений и темы...
+🔍 [DEBUG] Загружаем модуль semantic-analyzer.cjs...
+🔍 [DEBUG] Создаем экземпляр SemanticAnalyzer...
+🔍 [DEBUG] SemanticAnalyzer создан, запускаем analyzeSemantics...
+🔬 [2025-07-27T13:11:47.907Z] SEMANTIC ANALYZER: Семантический анализ запроса: "здравствуй" 
+🔬 [2025-07-27T13:11:47.907Z] SEMANTIC ANALYZER: Анализирую кластеры для запроса: "здравствуй" 
+🔬 [2025-07-27T13:11:47.908Z] SEMANTIC ANALYZER: Кластер conversation: счет=15, уверенность=100%, совпало ключевых=1, связанных=0 
+🔬 [2025-07-27T13:11:47.908Z] SEMANTIC ANALYZER: Кластер simple_greeting: счет=10, уверенность=80%, совпало ключевых=1, связанных=0 
+🔬 [2025-07-27T13:11:47.908Z] SEMANTIC ANALYZER: Определен лучший семантический кластер: conversation (уверенность: 100%) 
+🔬 [2025-07-27T13:11:47.908Z] SEMANTIC ANALYZER: Обнаружено намерений: 0 []
+🔬 [2025-07-27T13:11:47.908Z] SEMANTIC ANALYZER: Извлеченные контекстные подсказки: {
+  "business_context": null,
+  "style_hints": [],
+  "color_hints": [],
+  "usage_hints": []
+}
+🔬 [2025-07-27T13:11:47.909Z] SEMANTIC ANALYZER: Построенные логические цепочки: []
+🔬 [2025-07-27T13:11:47.909Z] SEMANTIC ANALYZER: Выявленные неявные требования: []
+🔬 [2025-07-27T13:11:47.909Z] SEMANTIC ANALYZER: Кластер добавил: 100% уверенности 
+🔬 [2025-07-27T13:11:47.909Z] SEMANTIC ANALYZER: Финальная уверенность семантического анализа: 100.0% (факторов: 1) 
+🔬 [2025-07-27T13:11:47.909Z] SEMANTIC ANALYZER: ✅ ИСПРАВЛЕННЫЙ семантический анализ с правильной структурой: {
+  "cluster_name": "conversation",
+  "query_type": "dialog",
+  "dialog_category": "general_chat",
+  "confidence": 100
+}
+🔍 [DEBUG] analyzeSemantics завершен
+✅ ЭТАП 1: intent=undefined, тема=undefined, confidence=100

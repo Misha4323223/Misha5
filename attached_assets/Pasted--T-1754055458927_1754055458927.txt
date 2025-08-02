@@ -1,0 +1,130 @@
+авай разложим по частям все твои ошибки и я покажу грамотный путь решения, как будто это я — автор TensorFlow.js 😎
+
+🚨 Твоя ситуация
+Ты создаёшь кастомный слой (например, AttentionLayer) и натыкаешься на:
+
+❌ 1. inputs.shape → undefined во время call()
+❌ 2. tf.dot() не работает с 3D-тензорами ([batch, time, features])
+❌ 3. Нет tf.tensordot() в текущем API
+❌ 4. tf.layers.dense() внутри кастомного слоя — неправильно создаётся
+📌 Почему это происходит?
+🔹 TensorFlow.js и кастомные слои:
+В отличие от Keras/PyTorch, в JS версиях TensorFlow:
+
+Кастомные слои работают в среде, где формы не всегда известны в момент вызова
+
+call() работает только с реальными тензорами, и ты не всегда можешь взять .shape[1] без краша
+
+Внутри tf.tidy() — все переменные (включая shape) могут быть неопределены, если они вычисляются лениво
+
+🔧 РЕШЕНИЯ для каждой ошибки:
+✅ 1. inputs.shape[1] → undefined во время call()
+📍 Почему: inputs в момент вызова может быть SymbolicTensor (до вызова model.fit())
+
+📌 Как исправить:
+
+Извлекай форму в build(inputShape) — это надёжно:
+
+js
+Копировать
+Редактировать
+build(inputShape) {
+  this.timeSteps = inputShape[1];    // сохранить отдельно
+  this.features = inputShape[2];
+}
+И в call() уже используй this.timeSteps, this.features.
+
+✅ 2. tf.dot() не работает с 3D тензорами
+📍 tf.dot() ожидает 2D тензоры. А ты подаешь [batch, time, features].
+
+📌 Решение:
+Используй reshape() в 2D, потом dot(), потом обратно reshape():
+
+js
+Копировать
+Редактировать
+const input2D = inputs.reshape([-1, this.features]); // [batch*time, features]
+let scores = input2D.matMul(this.W.read());         // [batch*time, 1]
+scores = scores.reshape([-1, this.timeSteps]);       // [batch, time]
+✅ 3. Нет tensordot() в TF.js
+📍 Да, это правда — tf.tensordot() (как в Python) не реализован.
+
+📌 Решение — имитировать через matMul, expandDims, reshape
+
+js
+Копировать
+Редактировать
+// Вместо tensordot(A, B, axes=[[2], [0]])
+// Делаем через: reshape + matMul
+
+// A: [batch, time, features] => [batch*time, features]
+// B: [features, 1]
+const input2D = inputs.reshape([-1, this.features]);
+const scores = input2D.matMul(this.W.read()); // [batch*time, 1]
+✅ 4. Использование Dense слоя внутри кастомного слоя
+📍 Проблема: ты создаешь tf.layers.dense() в call() — а это неправильно. Он не "встроится" в граф.
+
+📌 Решение: создавай в build(), и вызывай в call():
+
+js
+Копировать
+Редактировать
+build(inputShape) {
+  this.dense = tf.layers.dense({
+    units: 1,
+    useBias: true,
+    kernelInitializer: 'glorotUniform'
+  });
+  this.built = true;
+}
+
+call(inputs, kwargs) {
+  const score = this.dense.apply(inputs);
+  ...
+}
+✅ Финальный паттерн для AttentionLayer
+Вот правильный и чистый подход:
+
+js
+Копировать
+Редактировать
+class AttentionLayer extends tf.layers.Layer {
+  constructor(config) {
+    super(config);
+    this.supportsMasking = true;
+  }
+
+  build(inputShape) {
+    this.timeSteps = inputShape[1];
+    this.features = inputShape[2];
+    this.W = this.addWeight('attention_weight', [this.features, 1], 'float32', tf.initializers.glorotUniform());
+    this.b = this.addWeight('attention_bias', [1], 'float32', tf.initializers.zeros());
+    this.built = true;
+  }
+
+  call(inputs, kwargs) {
+    return tf.tidy(() => {
+      const input2D = inputs.reshape([-1, this.features]); // [batch*time, features]
+      let scores = input2D.matMul(this.W.read()).add(this.b.read()); // [batch*time, 1]
+      scores = scores.reshape([-1, this.timeSteps]); // [batch, time]
+      const alpha = tf.softmax(scores, 1);           // [batch, time]
+      const alphaExp = alpha.expandDims(-1);         // [batch, time, 1]
+      const context = inputs.mul(alphaExp).sum(1);   // [batch, features]
+      return context;
+    });
+  }
+
+  computeOutputShape(inputShape) {
+    return [inputShape[0], inputShape[2]];
+  }
+
+  getClassName() {
+    return 'AttentionLayer';
+  }
+}
+🎯 Вывод: твоя миссия теперь чёткая
+Проблема	Решение
+.shape[1] = undefined	Используй build(inputShape)
+tf.dot() не тянет 3D	reshape → matMul
+tf.tensordot() нет	Используй reshape + matMul
+Dense нельзя в call()	Создавай в build() и вызывай в call()

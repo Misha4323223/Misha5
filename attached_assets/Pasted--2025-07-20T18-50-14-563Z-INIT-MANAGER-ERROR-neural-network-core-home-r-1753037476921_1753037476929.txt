@@ -1,0 +1,32 @@
+🏗️ [2025-07-20T18:50:14.563Z] INIT-MANAGER ERROR: Ошибка инициализации neural-network-core: /home/runner/workspace/server/neural-network-core.cjs:1050
+      console.log(`   Токен ${index}: ${token} (валидный: ${isValid}, слово: "${word}", в диапазоне: ${isInRange})`);
+                      ^^^^^
+
+SyntaxError: Unexpected identifier 'Токен'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at cjsLoader (node:internal/modules/esm/translators:346:17)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:286:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:234:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:473:24)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:62:39)
+🏗️ [2025-07-20T18:50:14.565Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-network-core: /home/runner/workspace/server/neural-network-core.cjs:1050
+      console.log(`   Токен ${index}: ${token} (валидный: ${isValid}, слово: "${word}", в диапазоне: ${isInRange})`);
+                      ^^^^^
+
+SyntaxError: Unexpected identifier 'Токен'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at cjsLoader (node:internal/modules/esm/translators:346:17)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:286:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:234:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:473:24)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:62:39)
+🏗️ [2025-07-20T18:50:14.566Z] INIT-MANAGER: Критичный компонент neural-network-core упал, система может работать нестабильно 
+🏗️ [2025-07-20T18:50:14.566Z] INIT-MANAGER: На

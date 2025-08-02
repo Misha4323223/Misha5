@@ -1,0 +1,140 @@
+🔮 ЭТАП 2: Semantic Intuition - предугадывание желаний...
+🔮 [2025-07-27T13:19:40.116Z] SEMANTIC-INTUITION: 🔮 [SEMANTIC-INTUITION] Система семантической интуиции инициализирована 
+🔮 [2025-07-27T13:19:40.116Z] SEMANTIC-INTUITION: 🔮 [SEMANTIC-INTUITION] Система семантической интуиции инициализирована 
+🔮 [2025-07-27T13:19:40.116Z] SEMANTIC-INTUITION: 🔮 Генерация семантической интуиции {
+  "analysis": {
+    "query": "здравствуйте!",
+    "semantic_cluster": {
+      "name": "simple_greeting",
+      "score": 20,
+      "confidence": 100,
+      "cluster": {
+        "core": [
+          "привет",
+          "здравствуй",
+          "здравствуйте",
+          "хай",
+          "hi",
+          "hello",
+          "добро пожаловать",
+          "привет!",
+          "хай!"
+        ],
+        "related": [
+          "как дела",
+          "как поживаешь",
+          "как ты",
+          "доброе утро",
+          "добрый день",
+          "добрый вечер"
+        ],
+        "implications": [
+          "начало диалога",
+          "установление контакта",
+          "дружелюбное общение",
+          "требует краткого ответа"
+        ],
+        "typical_next_steps": [
+          "ответить на приветствие",
+          "представиться",
+          "предложить помощь"
+        ],
+        "token_limits": {
+          "min": 3,
+          "optimal": 6,
+          "max": 10
+        }
+      },
+      "matchedCore": [
+        "здравствуй",
+        "здравствуйте"
+      ],
+      "matchedRelated": []
+    },
+    "intentions": [],
+    "context_clues": {
+      "business_context": null,
+      "style_hints": [],
+      "color_hints": [],
+      "usage_hints": []
+    },
+    "logical_chain": [],
+    "implicit_requirements": [],
+    "intent": "greeting",
+    "category": "simple_greeting",
+    "emotion": "friendly",
+    "dominant_emotion": "friendly",
+    "cluster": "simple_greeting",
+    "entities": [
+      {
+        "type": "greeting",
+        "value": "здравствуй"
+      }
+    ],
+    "semantic_analysis": {
+      "semantic_cluster": {
+        "name": "simple_greeting",
+        "score": 20,
+        "confidence": 100,
+        "cluster": {
+          "core": [
+            "привет",
+            "здравствуй",
+            "здравствуйте",
+            "хай",
+            "hi",
+            "hello",
+            "добро пожаловать",
+            "привет!",
+            "хай!"
+          ],
+          "related": [
+            "как дела",
+            "как поживаешь",
+            "как ты",
+            "доброе утро",
+            "добрый день",
+            "добрый вечер"
+          ],
+          "implications": [
+            "начало диалога",
+            "установление контакта",
+            "дружелюбное общение",
+            "требует краткого ответа"
+          ],
+          "typical_next_steps": [
+            "ответить на приветствие",
+            "представиться",
+            "предложить помощь"
+          ],
+          "token_limits": {
+            "min": 3,
+            "optimal": 6,
+            "max": 10
+          }
+        },
+        "matchedCore": [
+          "здравствуй",
+          "здравствуйте"
+        ],
+        "matchedRelated": []
+      },
+      "intentions": [],
+      "context_clues": {
+        "business_context": null,
+        "style_hints": [],
+        "color_hints": [],
+        "usage_hints": []
+      },
+      "query_type": "simple_greeting",
+      "dialog_category": "simple_greeting"
+    },
+    "confidence": 100
+  }
+}
+🔮 [2025-07-27T13:19:40.117Z] SEMANTIC-INTUITION: ✅ Семантическая интуиция сгенерирована {
+  "confidence": 0,
+  "insights": 1,
+  "leaps": 1
+}
+✅ ЭТАП 2: интуитивные предположения=0

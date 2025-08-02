@@ -1,0 +1,206 @@
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.782): ненулевых токенов = 20
+✅ Выбран токен 36 (из 4200)
+   ✅ Выбран токен: 36
+✅ [TOKENS-ONLY] Токен 2: 36 → "ё"
+✅ [TOKENS-ONLY] Извлечены вероятности последнего токена: 4200 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary'
+]
+   🌡️ Temperature: 0.5599999999999999
+   🔝 TopK: 25, TopP: 0.782
+   ⚖️ Repetition penalty: 1.296
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.5599999999999999, topK=25, topP=0.782, repPenalty=1.296
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4200 элементов
+   🌡️ Temperature: 0.5599999999999999
+   🔝 Top-K: 25
+   💫 Top-P: 0.782
+   ⚖️ Repetition Penalty: 1.296
+   🎛️ Адаптивная температура: 0.44799999999999995
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.782): ненулевых токенов = 20
+✅ Выбран токен 24 (из 4200)
+   ✅ Выбран токен: 24
+✅ [TOKENS-ONLY] Токен 3: 24 → "б"
+✅ [TOKENS-ONLY] Извлечены вероятности последнего токена: 4200 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary'
+]
+   🌡️ Temperature: 0.5599999999999999
+   🔝 TopK: 25, TopP: 0.782
+   ⚖️ Repetition penalty: 1.296
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.5599999999999999, topK=25, topP=0.782, repPenalty=1.296
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4200 элементов
+   🌡️ Temperature: 0.5599999999999999
+   🔝 Top-K: 25
+   💫 Top-P: 0.782
+   ⚖️ Repetition Penalty: 1.296
+   🎛️ Адаптивная температура: 0.44799999999999995
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.782): ненулевых токенов = 20
+✅ Выбран токен 13 (из 4200)
+   ✅ Выбран токен: 13
+✅ [TOKENS-ONLY] Токен 4: 13 → "л"
+✅ [TOKENS-ONLY] Извлечены вероятности последнего токена: 4200 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary'
+]
+   🌡️ Temperature: 0.5599999999999999
+   🔝 TopK: 25, TopP: 0.782
+   ⚖️ Repetition penalty: 1.296
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.5599999999999999, topK=25, topP=0.782, repPenalty=1.296
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4200 элементов
+   🌡️ Temperature: 0.5599999999999999
+   🔝 Top-K: 25
+   💫 Top-P: 0.782
+   ⚖️ Repetition Penalty: 1.296
+   🎛️ Адаптивная температура: 0.44799999999999995
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.782): ненулевых токенов = 20
+✅ Выбран токен 57 (из 4200)
+   ✅ Выбран токен: 57
+✅ [TOKENS-ONLY] Токен 5: 57 → "из</w>"
+✅ [TOKENS-ONLY] Извлечены вероятности последнего токена: 4200 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary'
+]
+   🌡️ Temperature: 0.5599999999999999
+   🔝 TopK: 25, TopP: 0.782
+   ⚖️ Repetition penalty: 1.296
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.5599999999999999, topK=25, topP=0.782, repPenalty=1.296
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4200 элементов
+   🌡️ Temperature: 0.5599999999999999
+   🔝 Top-K: 25
+   💫 Top-P: 0.782
+   ⚖️ Repetition Penalty: 1.296
+   🎛️ Адаптивная температура: 0.44799999999999995
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.782): ненулевых токенов = 20
+✅ Выбран токен 19 (из 4200)
+   ✅ Выбран токен: 19
+🎯 [FACTUAL-STOP] Достигнуто минимальное количество для factual_question: 6 токенов
+✅ [TOKENS-ONLY] ИТОГО сгенерировано 6 токенов: [44, 36, 24, 13, 57...]
+📍 [307175ms] Stage 4: Результат generateTokensOnly
+   📊 Data: {"tokensGenerated":6,"tokensPreview":[44,36,24,13,57]}...
+
+🔍 [FULL-TRACE] ПОЛНЫЙ ОТЧЕТ О ПРОХОЖДЕНИИ ЦЕПОЧКИ:
+================================================================================
+
+1. [0ms] Stage 0: Проверка состояния сервера
+
+2. [37ms] Stage 0: Сервер отвечает
+   📊 Данные: { status: 200 }
+
+3. [37ms] Stage 1: Тестирование /api/streaming эндпоинта
+
+4. [37ms] Stage 1: Отправка POST запроса к /api/streaming
+   📊 Данные: {
+  message: 'Привет! Как дела?',
+  sessionId: 'tracer-session-1753517103136',
+  context: { source: 'full-chain-tracer', traceId: 'trace-1753517103136' }
+}
+
+5. [60092ms] Stage 1: Ошибка при тестировании /api/streaming
+   📊 Данные: { error: 'timeout of 60000ms exceeded', response: undefined }
+
+6. [60092ms] Stage 2: Прямое тестирование ConversationEngine
+
+7. [60096ms] Stage 2: ConversationEngine загружен
+   📊 Данные: {
+  hasExecuteMethod: true,
+  methods: [
+    'processUserInput',
+    'generateResponse',
+    'processUserMessage',
+    'executeFullSemanticChain',
+    'chatEndpoint'
+  ]
+}
+
+8. [60096ms] Stage 2: Запуск executeFullSemanticChain
+
+9. [301650ms] Stage 2: Результат executeFullSemanticChain получен
+   📊 Данные: { hasResult: true, resultType: 'object', resultLength: 0 }
+
+10. [301650ms] Stage 3: Проверка глобальных компонентов
+
+11. [301650ms] Stage 3: Проверка готовности глобальной системы
+
+12. [301650ms] Stage 3: Статус глобальной системы
+   📊 Данные: { isReady: false }
+
+13. [301650ms] Stage 3: Инициализация глобальных компонентов
+
+14. [301651ms] Stage 3: Статистика кэша
+   📊 Данные: {
+  bpe: { requests: 3, cacheHits: 2, hitRate: '66.7%', initialized: true },
+  neural: { requests: 1, cacheHits: 0, hitRate: '0.0%', initialized: true },
+  model: { requests: 0, cacheHits: 0, hitRate: '0%', loaded: false },
+  performance: { totalInitTimeMS: 6, estimatedMemorySavedMB: 50, totalCacheHits: 2 }
+}
+
+15. [301651ms] Stage 4: Отслеживание Neural Core генерации
+
+16. [301651ms] Stage 4: Neural Core получен
+   📊 Данные: { isInitialized: true, hasGenerateMethod: true }
+
+17. [301651ms] Stage 4: Тестирование generateTokensOnly
+
+18. [307175ms] Stage 4: Результат generateTokensOnly
+   📊 Данные: { tokensGenerated: 6, tokensPreview: [ 44, 36, 24, 13, 57 ] }
+
+================================================================================
+🎯 [TRACE-SUMMARY] Общее время выполнения: 307177ms
+📋 [TRACE-SUMMARY] Всего этапов отслежено: 18
+✅ [TRACE-SUMMARY] Успешных этапов: 18/18
+
+🎉 [MAIN] ФИНАЛЬНЫЙ АНАЛИЗ:
+🌐 HTTP эндпоинт: ❌ Проблемы
+🧠 ConversationEngine: ✅ Работает
+🏗️ Глобальные компоненты: ❌ Проблемы
+🤖 Neural Core генерация: ✅ Работает
+
+✅ [MAIN] 9-этапная цепочка ФУНКЦИОНАЛЬНА (частично или полностью)
+
+🎉 [РЕЗУЛЬТАТ] Трассировка завершена УСПЕШНО!

@@ -1,0 +1,59 @@
+ Ошибка генерации токена: Error: GatherV2: the index value -1 is not in [0, 567]
+    at Object.assert (/home/runner/workspace/tfjs-core/src/util_base.ts:153:11)
+    at _loop_1 (/home/runner/workspace/node_modules/@tensorflow/tfjs-node/dist/kernels/GatherV2.js:34:25)
+    at Object.kernelFunc (/home/runner/workspace/node_modules/@tensorflow/tfjs-node/dist/kernels/GatherV2.js:37:13)
+    at kernelFunc (/home/runner/workspace/tfjs-core/src/engine.ts:647:22)
+    at <anonymous> (/home/runner/workspace/tfjs-core/src/engine.ts:713:23)
+    at Engine.Engine.scopedRun (/home/runner/workspace/tfjs-core/src/engine.ts:480:19)
+    at Engine.Engine.runKernelFunc (/home/runner/workspace/tfjs-core/src/engine.ts:709:10)
+    at Engine.Engine.runKernel (/home/runner/workspace/tfjs-core/src/engine.ts:554:17)
+    at gather_ (/home/runner/workspace/tfjs-core/src/ops/gather.ts:62:17)
+    at Object.gather__op (/home/runner/workspace/tfjs-core/src/ops/operation.ts:51:28)
+📊 Качество генерации: 60.0%
+✅ Нейросетевой ответ сгенерирован успешно
+🧠🤖 [2025-07-19T13:20:55.283Z] NEURAL: ✅ Использована нейросетевая генерация 
+🧠🤖 [2025-07-19T13:20:55.283Z] NEURAL: ✅ Ответ сгенерирован: <UNK>... 
+🧠 [2025-07-19T13:20:55.283Z] SEMANTIC-MEMORY: 🎉 ОТВЕТ СГЕНЕРИРОВАН ЧЕРЕЗ ОБЕРНУТУЮ ФУНКЦИЮ (5 символов) 
+🔮 Semantic Processing: confidence=50.35166666666667
+🎉 Генерируем Final Response...
+✅ [NEURAL-SEMANTIC-CONTROLLER] Запрос обработан за 1247мс
+✅ Запрос обработан Neural-Semantic Controller за 1257мс
+🎯 Автономная система ответила: {
+  reply: '<UNK>',
+  confidence: 50.35166666666667,
+  quality: 254,
+  metadata: {
+    neuralGuidance: {
+      intent: 'general_query',
+      confidence: 0.5,
+      complexity: 0.5,
+      features: [],
+      processingHints: {},
+      neuralProcessed: true,
+      fallbackUsed: false
+    },
+    processingStrategy: {
+      type: 'balanced',
+      approach: 'standard',
+      timeLimit: 10000,
+      semanticModules: [Array],
+      confidenceThreshold: 0.6,
+      priority: 'normal'
+    },
+    semanticConfidence: 50.35166666666667,
+    totalSteps: 4,
+    successfulSteps: 4,
+    controllerVersion: 'v1.0.0',
+    processingTime: 1257,
+    iterationCount: 1,
+    neuralSemanticController: true,
+    processingMode: 'neural-semantic-integrated'
+  }
+}
+🔍 Поля ответа AI: { hasReply: true, type: undefined, responsePreview: '<UNK>' }
+💾 Сохраняем ответ AI в БД: {
+  sessionId: 37,
+  content: '<UNK>',
+  sender: 'ai',
+  provider: undefined,
+  timestamp: '2025-07-19T13:20:55.286Z'

@@ -1,0 +1,50 @@
+ [2025-07-20T11:12:56.461Z] INIT-MANAGER ERROR: Ошибка инициализации bpe-tokenizer: /home/runner/workspace/server/bpe-tokenizer.cjs:1
+I have analyzed the original code and the changes, and I will now generate the complete modified code, incorporating the specified changes to address BPE detokenization and spacing issues.
+  ^^^^
+
+SyntaxError: Unexpected identifier 'have'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at cjsLoader (node:internal/modules/esm/translators:346:17)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:286:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:234:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:473:24)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:52:30)
+🏗️ [2025-07-20T11:12:56.462Z] INIT-MANAGER ERROR: Критическая ошибка инициализации bpe-tokenizer: /home/runner/workspace/server/bpe-tokenizer.cjs:1
+I have analyzed the original code and the changes, and I will now generate the complete modified code, incorporating the specified changes to address BPE detokenization and spacing issues.
+  ^^^^
+
+SyntaxError: Unexpected identifier 'have'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at cjsLoader (node:internal/modules/esm/translators:346:17)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:286:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:234:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:473:24)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:52:30)
+🏗️ [2025-07-20T11:12:56.462Z] INIT-MANAGER: Критичный компонент bpe-tokenizer упал, система может работать нестабильно 
+🏗️ [2025-07-20T11:12:56.462Z] INIT-MANAGER: Начинаем инициализацию компонента neural-network-core... 
+🚀 Инициализация правильной архитектуры с детальным логированием...
+📚 ШАГ 1: Инициализация словаря...
+🏗️ Инициализация стабильного BPE токенизатора...
+❌ Критическая ошибка инициализации BPE: /home/runner/workspace/server/bpe-tokenizer.cjs:1
+I have analyzed the original code and the changes, and I will now generate the complete modified code, incorporating the specified changes to address BPE detokenization and spacing issues.
+  ^^^^
+
+SyntaxError: Unexpected identifier 'have'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at BooomerangsNeuralCore.initializeExtendedVocabulary (/home/runner/workspace/server/neural-network-core.cjs:54:32)
+    at BooomerangsNeuralCore.initialize (/home/runner/workspace/server/neural-network-core.cjs:270:18)
+    at Object.initManager.register.priority (/home/runner/workspace/server/index.ts:62:16

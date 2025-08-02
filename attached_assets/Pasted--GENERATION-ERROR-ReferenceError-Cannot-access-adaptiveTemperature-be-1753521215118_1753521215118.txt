@@ -1,0 +1,26 @@
+❌ [GENERATION-ERROR] Ошибка генерации токена: ReferenceError: Cannot access 'adaptiveTemperature' before initialization
+    at AdvancedSampling.sample (/home/runner/workspace/server/advanced-sampling.cjs:67:27)
+    at AdvancedSampling.contextAwareSample (/home/runner/workspace/server/advanced-sampling.cjs:360:17)
+    at BooomerangsNeuralCore.generateWithAdvancedSampling (/home/runner/workspace/server/neural-network-core.cjs:1498:49)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async BooomerangsNeuralCore.generateResponse (/home/runner/workspace/server/neural-network-core.cjs:1140:29)
+    at async NeuralIntegrationLayer.generateNeuralResponse (/home/runner/workspace/server/neural-integration.cjs:984:29)
+    at async NeuralProcessor.generateResponse (/home/runner/workspace/server/semantic-memory/natural-language-generator.cjs:147:32)
+    at async Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:728:29)
+    at async /home/runner/workspace/server/streaming-routes.js:41:32
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization
+🧠🤖 [2025-07-26T09:13:13.682Z] NEURAL: ❌ КРИТИЧЕСКАЯ ошибка нейросетевой генерации: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization 
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization
+❌ КРИТИЧЕСКАЯ ОШИБКА В СЕМАНТИЧЕСКОЙ ЦЕПОЧКЕ: Error: ЭТАП 8 критическая ошибка: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:766:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:41:32
+❌ [API-STREAMING] Ошибка в 9-этапной цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:808:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:41:32
+❌ [API-STREAMING] Ошибка в семантической цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: Critical error in token generation: Cannot access 'adaptiveTemperature' before initialization
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:808:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:41:32
+9:13:13 AM [express] POST /api/streaming 500 in 9892ms :: {"success":false,"error":"Семантическая це…

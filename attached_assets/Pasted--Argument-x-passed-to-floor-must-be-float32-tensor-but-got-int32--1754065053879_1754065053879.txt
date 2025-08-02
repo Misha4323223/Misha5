@@ -1,0 +1,25 @@
+❌ КРИТИЧЕСКАЯ ОШИБКА ОБУЧЕНИЯ: Argument 'x' passed to 'floor' must be float32 tensor, but got int32 tensor
+Stack: Error: Argument 'x' passed to 'floor' must be float32 tensor, but got int32 tensor
+    at assertDtype (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5538:15)
+    at convertToTensor (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5545:9)
+    at floor_ (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:13267:14)
+    at Object.floor__op (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5612:29)
+    at /home/runner/workspace/node_modules/@tensorflow/tfjs-layers/dist/tf-layers.node.js:20323:61
+    at /home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4562:22
+    at Engine.scopedRun (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4572:23)
+    at Engine.tidy (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4561:21)
+    at Object.tidy (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:6316:19)
+    at sparseCategoricalCrossentropy$1 (/home/runner/workspace/node_modules/@tensorflow/tfjs-layers/dist/tf-layers.node.js:20322:16)
+
+❌ Критическая ошибка: Error: Argument 'x' passed to 'floor' must be float32 tensor, but got int32 tensor
+    at assertDtype (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5538:15)
+    at convertToTensor (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5545:9)
+    at floor_ (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:13267:14)
+    at Object.floor__op (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:5612:29)
+    at /home/runner/workspace/node_modules/@tensorflow/tfjs-layers/dist/tf-layers.node.js:20323:61
+    at /home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4562:22
+    at Engine.scopedRun (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4572:23)
+    at Engine.tidy (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:4561:21)
+    at Object.tidy (/home/runner/workspace/node_modules/@tensorflow/tfjs-core/dist/tf-core.node.js:6316:19)
+    at sparseCategoricalCrossentropy$1 (/home/runner/workspace/node_modules/@tensorflow/tfjs-layers/dist/tf-layers.node.js:20322:16)
+~/workspace$ 

@@ -1,0 +1,30 @@
+🧠 ЭТАП 3: Meta Semantic Engine - мета-анализ процесса понимания...
+❌ КРИТИЧЕСКАЯ ОШИБКА В СЕМАНТИЧЕСКОЙ ЦЕПОЧКЕ: TypeError: InitManager.getInstance is not a function
+    at getMetaSemanticEngine (/home/runner/workspace/server/conversation-engine.cjs:215:33)
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:418:32)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)
+🔍 [DEBUG] Время до ошибки: 12 мс
+🔍 [DEBUG] Тип ошибки: object
+🔍 [DEBUG] Сообщение ошибки: InitManager.getInstance is not a function
+🔍 [DEBUG] Stack trace: TypeError: InitManager.getInstance is not a function
+    at getMetaSemanticEngine (/home/runner/workspace/server/conversation-engine.cjs:215:33)
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:418:32)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)
+🔍 [DEBUG] Входные данные - userInput: rfr ndjb ltkf
+🔍 [DEBUG] Входные данные - context: {"sessionId":"42","requireFullChain":true,"streamingMode":true}
+❌ [API-STREAMING] Ошибка в 9-этапной цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:842:11)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)
+🔍 [DEBUG] Тип ошибки chainError: object
+🔍 [DEBUG] Сообщение ошибки: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+🔍 [DEBUG] Stack trace: Error: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:842:11)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)
+❌ [API-STREAMING] Ошибка в семантической цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:842:11)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)
+🔍 [DEBUG] Тип ошибки в main catch: object
+🔍 [DEBUG] Сообщение ошибки: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+🔍 [DEBUG] Stack trace: Error: Семантическая цепочка КРИТИЧЕСКИ важна: InitManager.getInstance is not a function
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:842:11)
+    at async <anonymous> (/home/runner/workspace/server/streaming-routes.js:46:32)

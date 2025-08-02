@@ -1,0 +1,59 @@
+🔍 АНАЛИЗ ПРОБЛЕМ В СИСТЕМЕ
+❌ КРИТИЧЕСКИЕ ПРОБЛЕМЫ, ОБНАРУЖЕННЫЕ:
+1. БЕСКОНЕЧНАЯ РЕКУРСИЯ В СЕМАНТИЧЕСКИХ МОДУЛЯХ
+
+Проблема: В файлах semantic-analyzer.cjs, meta-semantic-engine.cjs, emotional-semantic-matrix.cjs и conversation-engine.cjs есть взаимные вызовы, которые создают циклы.
+
+Конкретные места:
+
+    conversation-engine.cjs (строки 20-75): функции getEmotionalSemanticMatrix(), getUserProfiler(), getPredictiveSystem() вызывают друг друга через менеджер
+    Каждый модуль логирует одно и то же сообщение многократно в циклах
+    Нет проверок на предотвращение повторных вызовов в рамках одного запроса
+
+2. ДУБЛИРОВАННАЯ ИНИЦИАЛИЗАЦИЯ NEURAL INTEGRATION
+
+Проблема: В neural-integration.cjs (строки 35-80):
+
+// КРИТИЧЕСКОЕ ИСПРАВЛЕНИЕ: Возвращаем проверку инициализации в класс
+if (this.isInitialized) {
+  console.log('🔧 Neural Integration Layer уже инициализирован');
+  return this;
+}
+
+Но дальше все равно происходит попытка загрузить компонент из менеджера И создать fallback экземпляр.
+3. ПРОБЛЕМЫ С УПРАВЛЕНИЕМ ПАМЯТЬЮ
+
+Проблема в bpe-tokenizer.cjs:
+
+    Строки 28-51: Проверка инициализации работает неправильно
+    Функция isComponentInitialized не существует в initialization-manager.cjs (только isInitialized)
+    Создаются новые экземпляры Map даже при копировании данных (строки 42-45)
+
+Проблема в cache-manager.cjs:
+
+    Строки 15-18: Лимиты установлены слишком консервативно (200 записей, 2 минуты TTL)
+    Агрессивная очистка каждые 30 секунд может создавать cascade эффекты
+
+4. ОТСУТСТВУЮЩИЕ МЕТОДЫ В INITIALIZATION-MANAGER
+
+Проблема: В initialization-manager.cjs отсутствуют критические функции:
+
+    isComponentInitialized() - используется в bpe-tokenizer
+    getComponent() вместо get() - несоответствие API
+    Нет метода registerCoreComponents() как упомянуто в replit.md
+
+5. ПРОБЛЕМЫ С WEBSOCKET И EVENT LISTENERS
+
+Не реализованы в текущем коде:
+
+    Отмена WebSocket соединений при падении
+    Cleanup event listeners
+    Timeout cascade prevention
+
+6. MEMORY LEAKS В BPE ТОКЕНИЗАТОРЕ
+
+Проблема в строках 96-124:
+
+    Каждый раз создается новый Map для wordCounts
+    Нет cleanup после обучения BPE
+    300 итераций слияния создают множество промежуточных объектов

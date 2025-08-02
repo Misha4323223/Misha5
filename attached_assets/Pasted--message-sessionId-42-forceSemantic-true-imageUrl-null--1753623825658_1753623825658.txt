@@ -1,0 +1,190 @@
+ message: 'привет как тебя назвали?',
+  sessionId: '42',
+  forceSemantic: true,
+  imageUrl: null
+}
+🧠 [API-STREAMING] Обрабатываем сообщение: "привет как тебя назвали?" для сессии 42
+🧠 [9-STAGE-CHAIN] Запускаем полную 9-этапную семантическую цепочку...
+🔍 [DEBUG] Входящий запрос - message: привет как тебя назвали?
+🔍 [DEBUG] Входящий запрос - sessionId: 42
+🔍 [DEBUG] Загружаем conversation-engine.cjs...
+♻️ [GLOBAL-CONVERSATION] Возвращаем кэшированный Conversation Engine
+🚫 [STREAMING] Инициализация заблокирована в streaming routes
+🔍 [DEBUG] conversation-engine загружен успешно
+🔍 [9-STAGE-CHAIN] Запускаем executeFullSemanticChain...
+🧠🔗 ЗАПУСК АДАПТИВНОЙ СЕМАНТИЧЕСКОЙ ЦЕПОЧКИ
+📝 Input: "привет как тебя назвали?..."
+🔍 [DEBUG] executeFullSemanticChain вызвана, начинаем инициализацию...
+🔍 [DEBUG] cleanInput определен: привет как тебя назвали?
+🚫 [NO-TEMPLATES] Все готовые ответы и шаблоны отключены - только реальная генерация
+🎯 ЭТАП 0: Адаптивный анализ типа запроса...
+🎯 [ADAPTIVE] Анализируем запрос: "привет как тебя назвали?..." (24 символов)
+🎯 [ADAPTIVE] Определен тип: simple_greeting, совпадения: [привет]
+⚙️ [ADAPTIVE] Создаем конфигурацию для типа: simple_greeting
+⚙️ [ADAPTIVE] Конфигурация: tokens=4, temp=0.3
+🎯 ЭТАП 0: Определен тип "simple_greeting", стратегия: conversational
+🎯 ЭТАП 0: Целевые токены: 4 (2-6)
+🔍 ЭТАП 1: Semantic Analyzer - анализ намерений и темы...
+🔍 [DEBUG] Загружаем модуль semantic-analyzer.cjs...
+🔍 [DEBUG] Создаем экземпляр SemanticAnalyzer...
+🔍 [DEBUG] SemanticAnalyzer создан, запускаем analyzeSemantics...
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Семантический анализ запроса: "привет как тебя назвали?" 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Анализирую кластеры для запроса: "привет как тебя назвали?" 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Кластер conversation: счет=15, уверенность=100%, совпало ключевых=1, связанных=0 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Кластер simple_greeting: счет=10, уверенность=80%, совпало ключевых=1, связанных=0 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Кластер simple_questions: счет=15, уверенность=100%, совпало ключевых=1, связанных=0 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Определен лучший семантический кластер: conversation (уверенность: 100%) 
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Обнаружено намерений: 0 []
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Извлеченные контекстные подсказки: {
+  "business_context": null,
+  "style_hints": [],
+  "color_hints": [],
+  "usage_hints": []
+}
+🔬 [2025-07-27T13:40:11.540Z] SEMANTIC ANALYZER: Построенные логические цепочки: []
+🔬 [2025-07-27T13:40:11.541Z] SEMANTIC ANALYZER: Выявленные неявные требования: []
+🔬 [2025-07-27T13:40:11.541Z] SEMANTIC ANALYZER: Кластер добавил: 100% уверенности 
+🔬 [2025-07-27T13:40:11.541Z] SEMANTIC ANALYZER: Финальная уверенность семантического анализа: 100.0% (факторов: 1) 
+🔬 [2025-07-27T13:40:11.541Z] SEMANTIC ANALYZER: ✅ ИСПРАВЛЕННЫЙ семантический анализ с правильной структурой: {
+  "cluster_name": "conversation",
+  "query_type": "dialog",
+  "dialog_category": "general_chat",
+  "confidence": 100
+}
+🔍 [DEBUG] analyzeSemantics завершен
+✅ ЭТАП 1: intent=conversation, тема=conversation, confidence=100
+🔮 ЭТАП 2: Semantic Intuition - предугадывание желаний...
+🔮 [2025-07-27T13:40:11.541Z] SEMANTIC-INTUITION: 🔮 [SEMANTIC-INTUITION] Система семантической интуиции инициализирована 
+🔮 [2025-07-27T13:40:11.541Z] SEMANTIC-INTUITION: 🔮 Генерация семантической интуиции {
+  "analysis": {
+    "query": "привет как тебя назвали?",
+    "semantic_cluster": {
+      "name": "conversation",
+      "score": 15,
+      "confidence": 100,
+      "cluster": {
+        "core": [
+          "привет",
+          "здравствуй",
+          "можешь",
+          "умеешь",
+          "что ты",
+          "помнишь",
+          "анализ"
+        ],
+        "related": [
+          "создать бизнес",
+          "создать компанию",
+          "можешь создавать",
+          "умеешь создавать",
+          "функции",
+          "возможности",
+          "как работаешь"
+        ],
+        "implications": [
+          "информационный запрос",
+          "обычное общение",
+          "вопрос о возможностях"
+        ],
+        "typical_next_steps": [
+          "предоставить информацию",
+          "объяснить возможности",
+          "продолжить диалог"
+        ]
+      },
+      "matchedCore": [
+        "привет"
+      ],
+      "matchedRelated": []
+    },
+    "intentions": [],
+    "context_clues": {
+      "business_context": null,
+      "style_hints": [],
+      "color_hints": [],
+      "usage_hints": []
+    },
+    "logical_chain": [],
+    "implicit_requirements": [],
+    "intent": "conversation",
+    "category": "conversation",
+    "emotion": "friendly",
+    "dominant_emotion": "friendly",
+    "cluster": "conversation",
+    "entities": [
+      {
+        "type": "greeting",
+        "value": "привет"
+      },
+      {
+        "type": "question_word",
+        "value": "как"
+      }
+    ],
+    "semantic_analysis": {
+      "semantic_cluster": {
+        "name": "conversation",
+        "score": 15,
+        "confidence": 100,
+        "cluster": {
+          "core": [
+            "привет",
+            "здравствуй",
+            "можешь",
+            "умеешь",
+            "что ты",
+            "помнишь",
+            "анализ"
+          ],
+          "related": [
+            "создать бизнес",
+            "создать компанию",
+            "можешь создавать",
+            "умеешь создавать",
+            "функции",
+            "возможности",
+            "как работаешь"
+          ],
+          "implications": [
+            "информационный запрос",
+            "обычное общение",
+            "вопрос о возможностях"
+          ],
+          "typical_next_steps": [
+            "предоставить информацию",
+            "объяснить возможности",
+            "продолжить диалог"
+          ]
+        },
+        "matchedCore": [
+          "привет"
+        ],
+        "matchedRelated": []
+      },
+      "intentions": [],
+      "context_clues": {
+        "business_context": null,
+        "style_hints": [],
+        "color_hints": [],
+        "usage_hints": []
+      },
+      "query_type": "dialog",
+      "dialog_category": "general_chat"
+    },
+    "confidence": 100
+  }
+}
+🔮 [2025-07-27T13:40:11.541Z] SEMANTIC-INTUITION: ✅ Семантическая интуиция сгенерирована {
+  "confidence": 0,
+  "insights": 1,
+  "leaps": 1
+}
+✅ ЭТАП 2: интуитивные предположения=0
+🧠 ЭТАП 3: Meta Semantic Engine - мета-анализ процесса понимания...
+🧠🔮 [2025-07-27T13:40:11.541Z] META-SEMANTIC: 🔍 Выполняем полный мета-анализ для: "привет как тебя назвали?..." 
+🧠🔮 [2025-07-27T13:40:11.541Z] META-SEMANTIC: 🔍 Рефлексивный анализ процесса понимания: "привет как тебя назвали?..." 
+🧠🔮 [2025-07-27T13:40:11.541Z] META-SEMANTIC: 📊 Найден confidence: 0.5 
+🧠🔮 [2025-07-27T13:40:11.541Z] META-SEMANTIC: 📊 Качество понимания: 5/10 
+🧠🔮 [2025-07-27T13:40:11.542Z] META-SEMANTIC: ⚡ Эффективность обработки: 7/10 
+🧠🔮 [2025-07-27T13:40:11.542Z] META-SEMANTIC: 📊 Мета-анализ завершен с качеством: 5/10 
+✅ ЭТАП 3: мета-анализ качества=N/A/10

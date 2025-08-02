@@ -1,0 +1,19 @@
+🔤 [FIXED-BPE] Детокенизация 100 токенов
+✅ [VALID-TOKENS] 100 валидных токенов
+✅ [SMART-RESULT]: Ьхеоэкология исследования ацъна киты уиэисследует чнягсоздает китов. рсщбиология о история кдымшиз фжк и как unk_3102слабоалкогольный вюппластичность переквалификации китов для unk_3699изучает ткитах. поэзия экосистемы бйэкстремофильная unk_3232unk_2877unk_3354неврологическая анализирует в активов. более море. с unk_3417unk_4173опорно-двигательную сервисов. экотуризм зunk_3396unk_3060лальтернативный unk_4061unk_4094выпускают блокчейн unk_3563исследователи поваров эгалитарная крупными решения unk_4172продолжает эндосимбиоз естественного программы постепенные популяций. улучшенными большее сахаров музейные плавание ёunk_3618.
+✅ [BPE RESULT]: Ьхеоэкология исследования ацъна киты уиэисследует чнягсоздает китов. рсщбиология о история кдымшиз ф...
+🔍 [RAW-RESULT] Сырой результат: Ьхеоэкология исследования ацъна киты уиэисследует чнягсоздает китов. рсщбиология о история кдымшиз ф...
+⚠️ Ошибка генерации нейросетевого ответа: userInput is not defined
+🧠🤖 [2025-07-22T17:52:33.590Z] NEURAL: ❌ КРИТИЧЕСКАЯ ошибка нейросетевой генерации: userInput is not defined 
+⚠️ ЭТАП 8: Natural Language Generator недоступен: userInput is not defined
+🎯 ПОЛНАЯ СЕМАНТИЧЕСКАЯ ЦЕПОЧКА ЗАВЕРШЕНА за 14739мс
+✅ [SEMANTIC] ЭТАП 2 ЗАВЕРШЕН: Processing result готов
+🧬 [SEMANTIC] ЭТАП 3: Запуск SemanticIntegrationLayer...
+🔧 [SEMANTIC] Прямое подключение к semantic-integration-layer...
+🔧 [SEMANTIC] SemanticIntegrationLayer экспорты: [ 'SemanticIntegrationLayer' ]
+❌ [SEMANTIC] ОШИБКА В СЕМАНТИЧЕСКОЙ ЦЕПОЧКЕ: Error: Метод chooseStrategy недоступен. Методы: constructor,analyzeWithSemantics,isModuleActive,shouldUseMetaSemantics,analyzeQueryComplexity,detectKnowledgeRequest,selectBestResult,getFallbackResponse,performMetaSemanticAnalysis,performStandardSemanticAnalysis,createSemanticResponse,createForcedAutonomousResponse,createEnhancedSemanticResponse,createEnhancedSemanticResponsePhase1,personalizePrompt,createPersonalizedResponse,createImageGenerationResponse,createConsultationResponse,createVectorizationResponse,createSearchResponse,createGeneralResponse,generateIntelligentFallbackResponse,normalizeSemanticDataForNLG,generateSmartResponse,extractCategoryFromSemantic,extractMainTopic,extractSubTopics,adjustConfidenceWithImageAnalysis,performBasicSemanticAnalysis,performEmotionalAnalysis,performUserProfiling,enrichWithExternalSources,generateRecommendations,calculateOverallConfidence,normalizeQueryForExternalSources,validateRegexPatterns,safeStringify,checkSystemHealth
+    at processSemanticChain (/home/runner/workspace/server/streaming-routes.js:76:13)
+    at async apiChatStream (/home/runner/workspace/server/streaming-routes.js:243:7)
+❌ [SEMANTIC] ДЕТАЛИ ОШИБКИ: Error: Метод chooseStrategy недоступен. Методы: constructor,analyzeWithSemantics,isModuleActive,shouldUseMetaSemantics,analyzeQueryComplexity,detectKnowledgeRequest,selectBestResult,getFallbackResponse,performMetaSemanticAnalysis,performStandardSemanticAnalysis,createSemanticResponse,createForcedAutonomousResponse,createEnhancedSemanticResponse,createEnhancedSemanticResponsePhase1,personalizePrompt,createPersonalizedResponse,createImageGenerationResponse,createConsultationResponse,createVectorizationResponse,createSearchResponse,createGeneralResponse,generateIntelligentFallbackResponse,normalizeSemanticDataForNLG,generateSmartResponse,extractCategoryFromSemantic,extractMainTopic,extractSubTopics,adjustConfidenceWithImageAnalysis,performBasicSemanticAnalysis,performEmotionalAnalysis,performUserProfiling,enrichWithExternalSources,generateRecommendations,calculateOverallConfidence,normalizeQueryForExternalSources,validateRegexPatterns,safeStringify,checkSystemHealth
+    at processSemanticChain (/home/runner/workspace/server/streaming-routes.js:76:13)
+    at async apiChatStream (/home/runner/workspace/server/streaming-routes.js:243:7)

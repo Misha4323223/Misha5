@@ -1,0 +1,34 @@
+❌ Ошибка генерации токена: ReferenceError: requestType is not defined
+    at BooomerangsNeuralCore.generateWithAdvancedSampling (/home/runner/workspace/server/neural-network-core.cjs:1651:9)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async BooomerangsNeuralCore.generateResponse (/home/runner/workspace/server/neural-network-core.cjs:1245:29)
+    at async NeuralIntegrationLayer.generateNeuralResponse (/home/runner/workspace/server/neural-integration.cjs:984:29)
+    at async NeuralProcessor.generateResponse (/home/runner/workspace/server/semantic-memory/natural-language-generator.cjs:147:32)
+    at async Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:716:29)
+    at async /home/runner/workspace/server/streaming-routes.js:289:32
+🔍 [BEFORE DETOKENIZE] Анализ сгенерированных токенов:
+   🎯 Количество сгенерированных токенов: 0
+   📊 Сгенерированные токены: []
+   📚 Словарь содержит токенов: 4200
+   📖 Обратный словарь содержит: 4200
+   🔧 vocabSize в модели: 4200
+🔍 [TOKEN VALIDATION] Проверка каждого токена:
+🎯 [CRITICAL-FIX] generateWithAdvancedSampling возвращает МАССИВ ТОКЕНОВ (не детокенизированный текст)
+✅ [TOKEN-RETURN] Возвращаем 0 токенов: [...]
+📊 Качество генерации токенов: 70.0%
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: generateWithAdvancedSampling не сгенерировал токенов
+🧠🤖 [2025-07-25T17:41:55.454Z] NEURAL: ❌ КРИТИЧЕСКАЯ ошибка нейросетевой генерации: generateWithAdvancedSampling не сгенерировал токенов 
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: generateWithAdvancedSampling не сгенерировал токенов
+❌ КРИТИЧЕСКАЯ ОШИБКА В СЕМАНТИЧЕСКОЙ ЦЕПОЧКЕ: Error: ЭТАП 8 критическая ошибка: generateWithAdvancedSampling не сгенерировал токенов
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:754:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:289:32
+❌ [API-STREAMING] Ошибка в цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: generateWithAdvancedSampling не сгенерировал токенов
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:796:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:289:32
+❌ [API-STREAMING] Ошибка в семантической цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: generateWithAdvancedSampling не сгенерировал токенов
+    at Object.executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:796:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async /home/runner/workspace/server/streaming-routes.js:289:32
+5:41:55 PM [express] POST /api/streaming 500 in 15628ms :: {"success":false,"error":"Семантическая ц…

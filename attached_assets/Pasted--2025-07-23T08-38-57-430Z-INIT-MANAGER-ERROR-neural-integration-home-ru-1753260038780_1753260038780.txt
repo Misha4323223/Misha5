@@ -1,0 +1,30 @@
+🏗️ [2025-07-23T08:38:57.430Z] INIT-MANAGER ERROR: Ошибка инициализации neural-integration: /home/runner/workspace/server/cache-manager.cjs:239
+Refactoring CacheManager to improve memory management and reduce cleanup cycles.
+            ^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'CacheManager'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (/home/runner/workspace/server/performance-enhancer.cjs:7:29)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+🏗️ [2025-07-23T08:38:57.430Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-integration: /home/runner/workspace/server/cache-manager.cjs:239
+Refactoring CacheManager to improve memory management and reduce cleanup cycles.
+            ^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'CacheManager'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Module._load (node:internal/modules/cjs/loader:1096:12)
+    at Module.require (node:internal/modules/cjs/loader:1298:19)
+    at require (node:internal/modules/helpers:182:18)
+    at Object.<anonymous> (/home/runner/workspace/server/performance-enhancer.cjs:7:29)
+    at Module._compile (node:internal/modules/cjs/loader:1529:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)

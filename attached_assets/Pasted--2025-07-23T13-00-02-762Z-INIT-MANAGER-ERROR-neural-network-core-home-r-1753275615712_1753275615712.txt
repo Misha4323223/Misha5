@@ -1,0 +1,30 @@
+🏗️ [2025-07-23T13:00:02.762Z] INIT-MANAGER ERROR: Ошибка инициализации neural-network-core: /home/runner/workspace/server/neural-network-core.cjs:150
+    const allTokens = [...baseTokens, ...commonWords, ...specialTokens];
+          ^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'allTokens'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Module._load (node:internal/modules/cjs/loader:1096:12)
+    at cjsLoader (node:internal/modules/esm/translators:298:15)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:240:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:263:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:540:24)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:62:39)
+🏗️ [2025-07-23T13:00:02.764Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-network-core: /home/runner/workspace/server/neural-network-core.cjs:150
+    const allTokens = [...baseTokens, ...commonWords, ...specialTokens];
+          ^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'allTokens'
+    at wrapSafe (node:internal/modules/cjs/loader:1472:18)
+    at Module._compile (node:internal/modules/cjs/loader:1501:20)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1275:32)
+    at Module._load (node:internal/modules/cjs/loader:1096:12)
+    at cjsLoader (node:internal/modules/esm/translators:298:15)
+    at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:240:7)
+    at ModuleJob.run (node:internal/modules/esm/module_job:263:25)
+    at async ModuleLoader.import (node:internal/modules/esm/loader:540:24)
+    at async Object.initManager.register.priority (/home/runner/workspace

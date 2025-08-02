@@ -1,0 +1,43 @@
+❌ Ошибка инициализации нейросети: /home/runner/workspace/server/conversation-engine.cjs:801
+          memoryContext: refinedThought<tool_code> || thought.memory
+                                                   ^^
+
+SyntaxError: Unexpected token '||'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at NeuralIntegrationLayer.initialize (/home/runner/workspace/server/neural-integration.cjs:80:33)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:79:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+🏗️ [2025-07-20T17:30:24.359Z] INIT-MANAGER ERROR: Ошибка инициализации neural-integration: /home/runner/workspace/server/conversation-engine.cjs:801
+          memoryContext: refinedThought<tool_code> || thought.memory
+                                                   ^^
+
+SyntaxError: Unexpected token '||'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at NeuralIntegrationLayer.initialize (/home/runner/workspace/server/neural-integration.cjs:80:33)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:79:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+🏗️ [2025-07-20T17:30:24.359Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-integration: /home/runner/workspace/server/conversation-engine.cjs:801
+          memoryContext: refinedThought<tool_code> || thought.memory
+                                                   ^^
+
+SyntaxError: Unexpected token '||'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at NeuralIntegrationLayer.initialize (/home/runner

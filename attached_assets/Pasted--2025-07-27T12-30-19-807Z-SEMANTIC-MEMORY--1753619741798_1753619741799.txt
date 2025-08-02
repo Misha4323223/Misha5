@@ -1,0 +1,59 @@
+🧠 [2025-07-27T12:30:19.807Z] SEMANTIC-MEMORY: 🚀 Начинаем инициализацию модулей через централизованный менеджер... 
+🧠 [2025-07-27T12:30:19.807Z] SEMANTIC-MEMORY: 🔄 Загружаем модули приоритета 1: [
+  "natural-language-generator",
+  "semantic-analyzer"
+]
+🧠 [2025-07-27T12:30:19.807Z] SEMANTIC-MEMORY DEBUG: 🔍 Загрузка модуля natural-language-generator независимо... 
+🧠 [2025-07-27T12:30:19.807Z] SEMANTIC-MEMORY DEBUG: 🔄 Очищен кэш require для natural-language-generator 
+🧠 [2025-07-27T12:30:19.808Z] SEMANTIC-MEMORY DEBUG: 🔍 Загрузка модуля semantic-analyzer независимо... 
+🧠 [2025-07-27T12:30:19.808Z] SEMANTIC-MEMORY DEBUG: 🔄 Очищен кэш require для semantic-analyzer 
+🧠 [2025-07-27T12:30:19.810Z] SEMANTIC-MEMORY DEBUG: ✅ Модуль-класс natural-language-generator успешно инстанцирован и проверен 
+🧠 [2025-07-27T12:30:19.810Z] SEMANTIC-MEMORY DEBUG: ✅ Модуль natural-language-generator прошел валидацию успешно 
+🧠 [2025-07-27T12:30:19.810Z] SEMANTIC-MEMORY DEBUG: ✅ Модуль semantic-analyzer прошел валидацию успешно 
+🧠 [2025-07-27T12:30:19.810Z] SEMANTIC-MEMORY: ✅ Модуль natural-language-generator загружен и валидирован успешно (3мс) 
+🧠 [2025-07-27T12:30:19.810Z] SEMANTIC-MEMORY: ✅ Модуль semantic-analyzer загружен и валидирован успешно (2мс) 
+🧠 [2025-07-27T12:30:19.811Z] SEMANTIC-MEMORY: 🔄 Загружаем модули приоритета 2: [
+  "meta-semantic-engine"
+]
+🧠 [2025-07-27T12:30:19.811Z] SEMANTIC-MEMORY DEBUG: 🔍 Загрузка модуля meta-semantic-engine независимо... 
+🧠 [2025-07-27T12:30:19.811Z] SEMANTIC-MEMORY DEBUG: 🔄 Очищен кэш require для meta-semantic-engine 
+🧠 [2025-07-27T12:30:19.820Z] SEMANTIC-MEMORY DEBUG: ✅ Модуль meta-semantic-engine прошел валидацию успешно 
+🧠 [2025-07-27T12:30:19.821Z] SEMANTIC-MEMORY: ✅ Модуль meta-semantic-engine загружен и валидирован успешно (10мс) 
+🧠 [2025-07-27T12:30:19.821Z] SEMANTIC-MEMORY: 🔄 Загружаем модули приоритета 3: [
+  "emotional-semantic-matrix"
+]
+🧠 [2025-07-27T12:30:19.821Z] SEMANTIC-MEMORY DEBUG: 🔍 Загрузка модуля emotional-semantic-matrix независимо... 
+💝🧠 [2025-07-27T12:30:19.822Z] EMOTIONAL-MATRIX: 🧠 Модели предсказания эмоциональных потребностей инициализированы 
+💝🧠 [2025-07-27T12:30:19.822Z] EMOTIONAL-MATRIX: 💝 Эмоционально-семантическая матрица инициализирована 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY DEBUG: ✅ Модуль emotional-semantic-matrix прошел валидацию успешно 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: ✅ Модуль emotional-semantic-matrix загружен и валидирован успешно (2мс) 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: 🎯 Инициализация завершена за 16мс: {
+  "totalModules": 4,
+  "successful": 4,
+  "failed": 0,
+  "successRate": "100.0%",
+  "cacheSize": 4,
+  "validationCacheSize": 4
+}
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: ✅ natural-language-generator: Генератор естественного языка (критически важный) (2мс) 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: ✅ semantic-analyzer: Семантический анализатор (критически важный) (2мс) 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: ✅ meta-semantic-engine: Мета семантик энжин (важный) (10мс) 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: ✅ emotional-semantic-matrix: Емоциональная матрица (опциональный) (2мс) 
+🧠 [2025-07-27T12:30:19.823Z] SEMANTIC-MEMORY: 🎉 Инициализация завершена успешно: {
+  "totalTime": 16,
+  "successRate": "4/4"
+}
+🎨 [2025-07-27T12:30:19.859Z] VISUAL-SEMANTIC: 🎨 Advanced Image Analyzer инициализирован 
+🎨 [2025-07-27T12:30:19.859Z] VISUAL-SEMANTIC: 👁️ Smart Vision Analyzer инициализирован 
+🎨 [2025-07-27T12:30:19.859Z] VISUAL-SEMANTIC: 🎯 Smart Object Detector инициализирован 
+🎨 [2025-07-27T12:30:19.859Z] VISUAL-SEMANTIC: 🎨 Visual-Semantic Extensions успешно инициализированы 
+🎨 [2025-07-27T12:30:19.859Z] VISUAL-SEMANTIC: 📊 Доступно модулей: 3 
+✅ [VISUAL-SEMANTIC] Visual-Semantic Extensions загружены через динамическое расширение
+ℹ️ [2025-07-27T12:30:19.860Z] SEMANTIC INFO: 🚀 Начинаем безопасную инициализацию модулей... 
+❌ [2025-07-27T12:30:19.861Z] SEMANTIC ERROR: ❌ Не удалось загрузить модуль natural-language-generator: Assignment to constant variable. 
+🔄 Возвращаем существующий экземпляр semantic-memory
+ℹ️ [2025-07-27T12:30:19.864Z] SEMANTIC INFO: ✅ Модуль semantic-memory загружен успешно 
+ℹ️ [2025-07-27T12:30:19.864Z] SEMANTIC INFO: ✅ Семантическая память загружена 
+ℹ️ [2025-07-27T12:30:19.865Z] SEMANTIC INFO: ✅ Модуль neural-integration загружен успешно 
+ℹ️ [2025-07-27T12:30:19.865Z] SEMANTIC INFO: ✅ Интеллектуальный процессор загружен 
+ℹ️ [2025-07-27T12:30:19.865Z] SEMANTIC INFO: 🎯 Инициализация модулей завершена 

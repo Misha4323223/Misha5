@@ -1,0 +1,25 @@
+ [TOKEN VALIDATION] Проверка каждого токена:
+⚠️ Пустой массив токенов для детокенизации
+🔍 [RAW-RESULT] Сырой результат: 
+🔥 [NO-ENHANCE] Возвращаем чистый нейросетевой результат без заглушек
+📊 Качество генерации: 70.0%
+✅ [6-LAYER-RESULT]: "..." (0 символов)
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: 6-layer Transformer не вернул текст - требуется отладка
+🧠🤖 [2025-07-25T12:24:41.719Z] NEURAL: ❌ КРИТИЧЕСКАЯ ошибка нейросетевой генерации: 6-layer Transformer не вернул текст - требуется отладка 
+❌ КРИТИЧЕСКАЯ ОШИБКА в 6-layer Transformer генерации: 6-layer Transformer не вернул текст - требуется отладка
+❌ КРИТИЧЕСКАЯ ОШИБКА В СЕМАНТИЧЕСКОЙ ЦЕПОЧКЕ: Error: ЭТАП 8 критическая ошибка: 6-layer Transformer не вернул текст - требуется отладка
+    at executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:675:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Module.processUserInput (/home/runner/workspace/server/conversation-engine.cjs:347:10)
+    at async /home/runner/workspace/server/streaming-routes.js:296:32
+❌ [API-STREAMING] Ошибка в цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: 6-layer Transformer не вернул текст - требуется отладка
+    at executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:717:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Module.processUserInput (/home/runner/workspace/server/conversation-engine.cjs:347:10)
+    at async /home/runner/workspace/server/streaming-routes.js:296:32
+❌ [API-STREAMING] Ошибка в семантической цепочке: Error: Семантическая цепочка КРИТИЧЕСКИ важна: ЭТАП 8 критическая ошибка: 6-layer Transformer не вернул текст - требуется отладка
+    at executeFullSemanticChain (/home/runner/workspace/server/conversation-engine.cjs:717:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async Module.processUserInput (/home/runner/workspace/server/conversation-engine.cjs:347:10)
+    at async /home/runner/workspace/server/streaming-routes.js:296:32
+12:24:41 PM [express] POST /api/streaming 500 in 40200ms :: {"success":false,"error":"Семантическая ц…

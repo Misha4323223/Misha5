@@ -1,0 +1,383 @@
+🧠 ЭТАП 6: Neural Network Core - токенизация и нейросеть...
+📝 ДИАГНОСТИКА - Чистый ввод пользователя: "покажи детализацию этапа 5"
+📝 ДИАГНОСТИКА - Исходный userInput: "покажи детализацию этапа 5"
+🔤 ДИАГНОСТИКА - Токенизируем строку: "покажи детализацию этапа 5"
+🔤 ДИАГНОСТИКА - Полученные токены: [19, 5, 14, 7, 30, 41, 18, 6, 8, 7, 13, 4, 21, 7, 29, 4, 1, 32, 8, 7, 19, 1725, 1] (23 токенов)
+   Токен 1: 19 → "п"
+   Токен 2: 5 → "о"
+   Токен 3: 14 → "к"
+   Токен 4: 7 → "а"
+   Токен 5: 30 → "ж"
+   Токен 6: 41 → "и</w>"
+   Токен 7: 18 → "д"
+   Токен 8: 6 → "е"
+   Токен 9: 8 → "т"
+   Токен 10: 7 → "а"
+   Токен 11: 13 → "л"
+   Токен 12: 4 → "и"
+   Токен 13: 21 → "з"
+   Токен 14: 7 → "а"
+   Токен 15: 29 → "ц"
+   Токен 16: 4 → "и"
+   Токен 17: 1 → "<UNK>"
+   Токен 18: 32 → "э"
+   Токен 19: 8 → "т"
+   Токен 20: 7 → "а"
+   Токен 21: 19 → "п"
+   Токен 22: 1725 → "а</w>"
+   Токен 23: 1 → "<UNK>"
+🚀 [ADAPTIVE-INTEGRATION] Передаем адаптивные параметры в Neural Core:
+   🎯 Тип запроса: factual_question
+   📊 Целевые токены: 10 (5-15)
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25
+   💫 TopP: 0.8
+   ⚖️ Repetition Penalty: 1.3
+🎓 [NEURAL-TRAINING] Обучаем ассоциацию: 23 токенов -> "Понимаю ваш запрос. Помогу разобраться...."
+✅ [NEURAL-TRAINING] Ассоциация сохранена: general_help
+🎓 [SEMANTIC-LEARNING] Обучили ассоциацию: "покажи детализацию этапа 5" -> "Понимаю ваш запрос. Помогу разобраться."
+🚀 [NEURAL-PREDICT] КРИТИЧЕСКОЕ ИСПРАВЛЕНИЕ: Прямое прогнозирование через 6-layer Transformer
+📊 [INPUT-TOKENS]: 23 токенов -> [19, 5, 14, 7, 30, 41, 18, 6, 8, 7...]
+🧠 [9-STAGE-CHAIN] Запуск 9-этапной нейросемантической цепочки
+🔧 [PARAMS] maxTokens=10, temp=0.1, type=factual_response
+🧠 [SEMANTIC-GUIDANCE] Семантический контекст для цепочки: intent=general, emotion=neutral
+📊 [SEMANTIC-INFO] Обученных ассоциаций в памяти: 5
+🧠 [SEMANTIC-GUIDANCE] Семантические ассоциации используются только для направления нейросети
+🚫 [NO-OVERRIDE] ПОДМЕНА нейросети отключена - используем только реальную генерацию
+✅ [SEMANTIC-CONTEXT] Передаем семантический контекст в нейросеть для умной генерации
+🤖 [NEURAL-GENERATION] Переходим к РЕАЛЬНОЙ нейросетевой генерации с семантическим руководством
+🚀 [TOKENS-ONLY] КРИТИЧЕСКОЕ ИСПРАВЛЕНИЕ: Принудительная генерация токенов
+🎯 [ADAPTIVE-TOKENS] Адаптивные параметры для generateTokensOnly:
+   📊 Токены: 5-10 токенов
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+   🎯 Тип: factual_question, стратегия: factual_response
+   🇷🇺 Russian boost: 1.2
+🧠 [TOKENS-ONLY] Применяем семантический контекст: general (neutral)
+🎯 [ADAPTIVE-SAMPLING] Используем адаптивные настройки для типа: factual_question
+🎯 [FACTUAL-LIMIT] ОГРАНИЧЕНО до 6 токенов для предотвращения зависания
+🎯 [TOKENS-ONLY] Генерируем 6 токенов (диапазон: 5-6) без детокенизации
+🔍 [TOKENS-ONLY] Входная последовательность: [19, 5, 14, 7, 30, 41, 18, 6, 8, 7...]
+⚙️ [SETTINGS] Финальные настройки: {
+  "maxTokens": 6,
+  "minTokens": 5,
+  "temperature": 0.1,
+  "topK": 25,
+  "topP": 0.8,
+  "repetitionPenalty": 1.3,
+  "enforceRussian": true,
+  "russianBoost": 1.2,
+  "generationType": "factual_response"
+}
+🎯 [ADAPTIVE-LIMIT] Цель: 6 токенов (мин: 5)
+🎯 [REQUEST-TYPE-CHECK] Тип запроса: factual_question (будет остановка при минимуме для simple_greeting)
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 937 (из 4182)
+   ✅ Выбран токен: 937
+✅ [TOKENS-ONLY] Токен 1: 937 → "фотоидентификация</w>"
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   🎛️ Адаптивная температура: 0.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 21 (из 4182)
+   ✅ Выбран токен: 21
+✅ [TOKENS-ONLY] Токен 2: 21 → "з"
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   🎛️ Адаптивная температура: 0.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 30 (из 4182)
+   ✅ Выбран токен: 30
+✅ [TOKENS-ONLY] Токен 3: 30 → "ж"
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   🎛️ Адаптивная температура: 0.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 1345 (из 4182)
+   ✅ Выбран токен: 1345
+✅ [TOKENS-ONLY] Токен 4: 1345 → "дерматологическая</w>"
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   🎛️ Адаптивная температура: 0.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 1004 (из 4182)
+   ✅ Выбран токен: 1004
+✅ [TOKENS-ONLY] Токен 5: 1004 → "токсикологические</w>"
+✅ [UNIFIED-TOKENS] Используем прямые вероятности: 4182 элементов
+🎯 [ADVANCED-SAMPLING] Получены опции: [
+  'maxTokens',
+  'minTokens',
+  'temperature',
+  'topK',
+  'topP',
+  'repetitionPenalty',
+  'enforceRussian',
+  'russianBoost',
+  'generationType',
+  'vocabularySize',
+  'reverseVocabulary',
+  'semanticContext'
+]
+   🌡️ Temperature: 0.1
+   🔝 TopK: 25, TopP: 0.8
+   ⚖️ Repetition penalty: 1.3
+🧠 [SEMANTIC-BIAS] Применяем семантический контекст из 9-этапной цепочки:
+   🎯 Intent: general
+   💭 Emotion: neutral
+   📂 Category: simple_questions
+   🎲 Confidence: 96
+⚙️ [ADVANCED-SAMPLING] Финальные параметры: temp=0.1, topK=25, topP=0.8, repPenalty=1.3
+🧠 [SEMANTIC-BIAS] Начинаем семантический биасинг для intent="general", emotion="neutral"
+   💭 Emotion bias: "о" (5): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "е" (6): 0.000 → 1.200 (+1.200)
+   💭 Emotion bias: "а" (7): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "т" (8): 0.000 → 0.480 (+0.480)
+   💭 Emotion bias: "н" (9): 0.000 → 1.920 (+1.920)
+   💭 Emotion bias: "в" (12): 0.000 → 1.920 (+1.920)
+✅ [SEMANTIC-BIAS] Применен биасинг к 405 токенам на основе семантического контекста
+🧠 [SEMANTIC-BIAS] Применен семантический биасинг на основе intent и emotion
+🎯 [ADVANCED SAMPLING] Начинаем семплинг с параметрами:
+   📊 Входные логиты: 4182 элементов
+   🌡️ Temperature: 0.1
+   🔝 Top-K: 25
+   💫 Top-P: 0.8
+   ⚖️ Repetition Penalty: 1.3
+   🎛️ Адаптивная температура: 0.3
+   📈 После применения температуры: топ-5 вероятностей = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🚫 После repetition penalty: топ-5 = [0.0002, 0.0002, 0.0002, 0.0002, 0.0002]
+   🔝 После top-K (25): ненулевых токенов = 25
+   💫 После top-P (0.8): ненулевых токенов = 20
+✅ Выбран токен 1355 (из 4182)
+   ✅ Выбран токен: 1355
+🎯 [FACTUAL-STOP] Достигнуто минимальное количество для factual_question: 6 токенов
+✅ [TOKENS-ONLY] ИТОГО сгенерировано 6 токенов: [937, 21, 30, 1345, 1004...]
+✅ [NEURAL-PREDICT] ВАЛИДАЦИЯ ПРОШЛА: 6 токенов сгенерировано
+📊 [OUTPUT-TOKENS]: [937, 21, 30, 1345, 1004, 1355...]
+🔍 [NEURAL-PREDICT] Токены готовы к передаче в детокенизацию
+   🧠 BPE готов: true
+   📚 Словарь размер: 4182
+   📖 Обратный словарь: 4182
+🎯 [CRITICAL-FIX] predict() возвращает массив токенов (не детокенизированный текст)
+🧠 Neural Core predict результат: 6 токенов
+✅ [ЭТАП 6] Валидация токенов прошла: 6 корректных токенов
+📊 [ЭТАП 6] Образец токенов: [937, 21, 30, 1345, 1004...]
+🔄 Запускаем семантическую детокенизацию...
+🚀 [DETOKENIZE] КРИТИЧЕСКОЕ ИСПРАВЛЕНИЕ: Принудительная детокенизация
+🔧 [DETOKENIZE] Обрабатываем 6 токенов: [937, 21, 30, 1345, 1004, 1355...]
+📚 [DETOKENIZE] Размер обратного словаря: 4182
+🔤 [TOKEN-0] ID: 937 → "фотоидентификация</w>"
+🔤 [TOKEN-1] ID: 21 → "з"
+🔤 [TOKEN-2] ID: 30 → "ж"
+🔤 [TOKEN-3] ID: 1345 → "дерматологическая</w>"
+🔤 [TOKEN-4] ID: 1004 → "токсикологические</w>"
+✅ [DETOKENIZE] СТАТИСТИКА:
+   📊 Всего токенов: 6
+   ✅ Обработано: 6
+   ⚠️ Пропущено: 0
+   📝 Финальный текст: "фотоидентификация зждерматологическая токсикологические токсикологическая"
+   📏 Длина результата: 73 символов
+✅ ЭТАП 6: обогащенная детокенизация (73 символов)
+🧠 Качество: 95.0%
+📊 Блоков: 1.3333333333333333

@@ -1,0 +1,66 @@
+🏗️ [2025-07-19T17:48:57.579Z] INIT-MANAGER ERROR: Ошибка инициализации neural-network-core: /home/runner/workspace/server/advanced-sampling.cjs:418
+  applyRussianLanguageFilter(probabilities, vocabularyMap, options = {}) {
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'applyRussianLanguageFilter'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+🏗️ [2025-07-19T17:48:57.581Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-network-core: /home/runner/workspace/server/advanced-sampling.cjs:418
+  applyRussianLanguageFilter(probabilities, vocabularyMap, options = {}) {
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'applyRussianLanguageFilter'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+🏗️ [2025-07-19T17:48:57.581Z] INIT-MANAGER: Критичный компонент neural-network-core упал, система может работать нестабильно 
+🏗️ [2025-07-19T17:48:57.581Z] INIT-MANAGER: Начинаем инициализацию компонента semantic-memory... 
+🧠 [2025-07-19T17:48:57.591Z] SEMANTIC-MEMORY: ✅ Параллельный процессор инициализирован 
+🧠 [2025-07-19T17:48:57.592Z] SEMANTIC-MEMORY: ✅ Семантический кэш инициализирован 
+✅ [2025-07-19T17:48:57.596Z] INIT-MANAGER SUCCESS: Компонент semantic-memory успешно инициализирован за 15мс 
+🏗️ [2025-07-19T17:48:57.596Z] INIT-MANAGER: Начинаем инициализацию компонента neural-integration... 
+🏗️ [2025-07-19T17:48:57.603Z] INIT-MANAGER ERROR: Ошибка инициализации neural-integration: /home/runner/workspace/server/advanced-sampling.cjs:418
+  applyRussianLanguageFilter(probabilities, vocabularyMap, options = {}) {
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'applyRussianLanguageFilter'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+🏗️ [2025-07-19T17:48:57.603Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-integration: /home/runner/workspace/server/advanced-sampling.cjs:418
+  applyRussianLanguageFilter(probabilities, vocabularyMap, options = {}) {
+  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'applyRussianLanguageFilter'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)

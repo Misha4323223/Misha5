@@ -1,0 +1,54 @@
+// conversation-engine.cjs
+
+const semanticAnalyzer = require("./semantic-analyzer.cjs");
+const semanticIntuition = require("./semantic-intuition.cjs");
+const metaSemanticEngine = require("./meta-semantic-engine.cjs");
+const semanticProjectManager = require("./semantic-project-manager.cjs");
+const bpeTokenizer = require("./bpe-tokenizer.cjs");
+const neuralCore = require("./neural-network-core.cjs");
+const semanticPostProcessor = require("./semantic-postprocessor.cjs");
+const naturalLanguageGenerator = require("./natural-language-generator.cjs");
+const smartLogger = require("./smart-logger.cjs");
+const userMemory = require("./user-memory-manager.cjs");
+
+async function processFullChain(userInput, context) {
+  smartLogger.step("📥 Новый запрос", userInput);
+
+  // 1. Semantic Analysis
+  const analysis = await semanticAnalyzer.analyze(userInput);
+  smartLogger.step("🎯 SemanticAnalyzer", analysis);
+
+  // 2. Semantic Intuition
+  const intuition = await semanticIntuition.generate(analysis);
+  smartLogger.step("🌀 SemanticIntuition", intuition);
+
+  // 3. Meta-Semantic Engine
+  const metaAnalysis = await metaSemanticEngine.process(intuition);
+  smartLogger.step("🧩 MetaSemanticEngine", metaAnalysis);
+
+  // 4. Task Assignment
+  const task = await semanticProjectManager.assign(metaAnalysis);
+  smartLogger.step("📋 SemanticProjectManager", task);
+
+  // 5. Enrich input with semantic markup
+  const enrichedInput = `#intent:${task.intent}\n#emotion:${analysis.emotion}\n#context:${task.context}\n${userInput}`;
+  smartLogger.step("📝 Enriched Input", enrichedInput);
+
+  // 6. Tokenize and Predict
+  const tokens = bpeTokenizer.encode(enrichedInput);
+  const prediction = await neuralCore.predict(tokens);
+  const rawOutput = bpeTokenizer.decode(prediction);
+  smartLogger.step("🔁 Neural Output", rawOutput);
+
+  // 7. Postprocess
+  const cleanOutput = semanticPostProcessor.clean(rawOutput);
+  smartLogger.step("🧼 PostProcessed", cleanOutput);
+
+  // 8. Final Output
+  const response = naturalLanguageGenerator.wrap(cleanOutput, task);
+  smartLogger.step("🧠 Final Response", response);
+
+  return response;
+}
+
+module.exports = { processFullChain };

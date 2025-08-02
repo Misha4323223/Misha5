@@ -1,0 +1,167 @@
+🚨🚨🚨 ВЫЗВАН ОБРАБОТЧИК /api/chat/sessions/:sessionId/messages
+🚨 ЗАПРОС К /api/chat/sessions/:sessionId/messages
+📝 Данные запроса: { content: 'шлюха', sender: 'user', provider: null, category: null }
+🆔 ID сессии: 37
+💾 Подготовленные данные сообщения: {
+  content: 'шлюха',
+  sender: 'user',
+  provider: null,
+  category: null,
+  sessionId: 37,
+  timestamp: '2025-07-19T12:17:27.430Z'
+}
+✅ Сохраняем сообщение пользователя
+🤖 Получаем ответ AI для сообщения: шлюха
+🧠 Используем conversation-engine для обработки запроса
+✅ Conversation Engine загружен из централизованного менеджера
+🧠 Neural Intent Analysis для: шлюха...
+🧠 АКТИВАЦИЯ ЕДИНОГО МОДУЛЯ СОЗНАНИЯ
+📝 Входной запрос: "шлюха..."
+🔄 Инициализируем Neural-Semantic Controller...
+🎯 Инициализация Neural-Semantic Controller...
+✅ Neural Integration загружен
+✅ Semantic Memory загружен
+✅ Conversation Engine загружен
+✅ Neural-Semantic Controller инициализирован (3/3 компонентов)
+🎯 Используем Neural-Semantic Controller для обработки
+🎯 [NEURAL-SEMANTIC-CONTROLLER] Обработка запроса: "шлюха..."
+🧠 Выполняем Neural Analysis...
+⚠️ Нейросеть еще не инициализирована, вызовите initializeNeuralIntegration()
+🧠 Neural Analysis: intent=general_query, confidence=0.4
+🎯 Генерируем Processing Strategy...
+🎯 Processing Strategy: balanced, approach=standard
+🔮 Выполняем Semantic Processing...
+🧠 [2025-07-19T12:17:27.865Z] SEMANTIC-MEMORY: 🧠 ОБРАБОТКА С NEURAL GUIDANCE: "шлюха..." 
+🧠 [2025-07-19T12:17:27.865Z] SEMANTIC-MEMORY: 🧠 Neural Guidance данные: {
+  "intent": "general_query",
+  "complexity": 0.5,
+  "strategy": "balanced",
+  "modulesCount": 2,
+  "timeLimit": 10000
+}
+🧠 [2025-07-19T12:17:27.865Z] SEMANTIC-MEMORY: 🎯 Активировано 2 модулей по neural рекомендациям 
+🧠 [2025-07-19T12:17:27.865Z] SEMANTIC-MEMORY: 📝 Используем последовательную обработку с neural guidance 
+🧠 [2025-07-19T12:17:27.865Z] SEMANTIC-MEMORY: 🚀 АНАЛИЗ С ПАРАЛЛЕЛЬНОЙ ОБРАБОТКОЙ: "шлюха..." 
+🔬 [2025-07-19T12:17:27.866Z] SEMANTIC ANALYZER: Семантический анализ запроса: "шлюха" 
+🔬 [2025-07-19T12:17:27.866Z] SEMANTIC ANALYZER: Анализирую кластеры для запроса: "шлюха" 
+🔬 [2025-07-19T12:17:27.867Z] SEMANTIC ANALYZER: Семантический кластер не найден для запроса: "шлюха" 
+🔬 [2025-07-19T12:17:27.867Z] SEMANTIC ANALYZER: Обнаружено намерений: 0 []
+🔬 [2025-07-19T12:17:27.867Z] SEMANTIC ANALYZER: Извлеченные контекстные подсказки: {
+  "business_context": null,
+  "style_hints": [],
+  "color_hints": [],
+  "usage_hints": []
+}
+🔬 [2025-07-19T12:17:27.867Z] SEMANTIC ANALYZER: Построенные логические цепочки: []
+🔬 [2025-07-19T12:17:27.867Z] SEMANTIC ANALYZER: Выявленные неявные требования: []
+🔬 [2025-07-19T12:17:27.868Z] SEMANTIC ANALYZER: 🎯 ОПРЕДЕЛЕНА категория по умолчанию: general_chat 
+🔬 [2025-07-19T12:17:27.868Z] SEMANTIC ANALYZER: Финальная уверенность семантического анализа: 0.0% (факторов: 0) 
+🔬 [2025-07-19T12:17:27.868Z] SEMANTIC ANALYZER: ✅ ИСПРАВЛЕННЫЙ семантический анализ с правильной структурой: {
+  "query_type": "general",
+  "dialog_category": "general_chat",
+  "confidence": 0
+}
+🧠🔮 [2025-07-19T12:17:27.868Z] META-SEMANTIC: 🧠🔮 ЗАПУСК МЕТА-СЕМАНТИЧЕСКОГО АНАЛИЗА: "{"userMessage":"шлюха","semanticAnalysis":{"query"..." 
+🧠🔮 [2025-07-19T12:17:27.868Z] META-SEMANTIC: 🔍 Рефлексивный анализ процесса понимания: "{"userMessage":"шлюха","semanticAnalysis":{"query"..." 
+🧠🔮 [2025-07-19T12:17:27.868Z] META-SEMANTIC: ⚠️ interpretationResult пустой, создаем базовую структуру 
+🧠🔮 [2025-07-19T12:17:27.869Z] META-SEMANTIC: 📊 Найден confidence: 0.5 
+🧠🔮 [2025-07-19T12:17:27.869Z] META-SEMANTIC: ⚠️ Нет истории анализов, используем базовую уверенность 
+🧠🔮 [2025-07-19T12:17:27.869Z] META-SEMANTIC: 📊 Качество понимания: 6/10 
+🧠🔮 [2025-07-19T12:17:27.869Z] META-SEMANTIC: ⚡ Эффективность обработки: 7/10 
+🧠🔮 [2025-07-19T12:17:27.869Z] META-SEMANTIC: 🔍 Валидация интерпретации: "{"userMessage":"шлюха","semanticAnalysis":{"query"..." 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: ✅ Валидация завершена: ПРОШЛА 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: 📊 Уверенность валидации: 81.0% 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: 🔧 Адаптивная оптимизация процесса понимания 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: 📈 Ожидаемое улучшение: +0.0% 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: 🔮 Прогнозирование семантической эволюции 
+🧠🔮 [2025-07-19T12:17:27.870Z] META-SEMANTIC: 🔬 Выполнение мета-мета анализа 
+🧠🔮 [2025-07-19T12:17:27.871Z] META-SEMANTIC: ✅ Мета-семантический анализ завершен за 3мс 
+🧠🔮 [2025-07-19T12:17:27.871Z] META-SEMANTIC: 📊 Итоговая оценка качества: 7.0/10 
+🧠🔮 [2025-07-19T12:17:27.871Z] META-SEMANTIC: 🎯 Уверенность мета-анализа: 70.3% 
+💝🧠 [2025-07-19T12:17:27.871Z] EMOTIONAL-MATRIX: 🔍 Анализ эмоционального контекста для: "шлюха..." 
+💝🧠 [2025-07-19T12:17:27.871Z] EMOTIONAL-MATRIX: 🎭 Начинаем эмоционально-семантический анализ: "шлюха..." 
+💝🧠 [2025-07-19T12:17:27.871Z] EMOTIONAL-MATRIX: 🔄 Обновление эмоционального состояния из текста: "шлюха..." 
+💝🧠 [2025-07-19T12:17:27.873Z] EMOTIONAL-MATRIX: 📊 Доминирующая эмоция: null (уверенность: 47.4%) 
+💝🧠 [2025-07-19T12:17:27.873Z] EMOTIONAL-MATRIX: 🔮 Предсказание эмоциональных потребностей для состояния: null 
+💝🧠 [2025-07-19T12:17:27.873Z] EMOTIONAL-MATRIX: 📊 Предсказано потребностей: 1 
+💝🧠 [2025-07-19T12:17:27.873Z] EMOTIONAL-MATRIX: 🎭 Адаптация ответа под эмоциональное состояние: null 
+💝🧠 [2025-07-19T12:17:27.874Z] EMOTIONAL-MATRIX: ✨ Ответ адаптирован с 5 модификациями 
+💝🧠 [2025-07-19T12:17:27.874Z] EMOTIONAL-MATRIX: ✨ Эмоционально-семантический анализ завершен за 3мс 
+💝🧠 [2025-07-19T12:17:27.874Z] EMOTIONAL-MATRIX: 🎯 Доминирующая эмоция: null 
+💝🧠 [2025-07-19T12:17:27.874Z] EMOTIONAL-MATRIX: 🔮 Предсказано потребностей: 1 
+💝🧠 [2025-07-19T12:17:27.874Z] EMOTIONAL-MATRIX: ✅ Эмоциональный анализ завершен {
+  "dominantEmotion": null,
+  "confidence": 0.4736012596902968,
+  "adaptationsCount": 5
+}
+🧠 [2025-07-19T12:17:27.874Z] SEMANTIC-MEMORY: ✅ АНАЛИЗ ЗАВЕРШЕН: Общая уверенность: 70.3% 
+🧠 [2025-07-19T12:17:27.874Z] SEMANTIC-MEMORY: ⚡ Время обработки: 9мс 
+⚠️ [2025-07-19T12:17:27.875Z] SEMANTIC-DASHBOARD: 🚨 [ALERT] semantic-memory: unknown → healthy (info) 
+🧠 [2025-07-19T12:17:27.875Z] SEMANTIC-MEMORY: 🎯 Выполняем РЕАЛЬНУЮ генерацию ответа через обернутую функцию... 
+⚠️ Нейросеть еще не инициализирована, вызовите initializeNeuralIntegration()
+🧠🤖 [2025-07-19T12:17:27.875Z] NEURAL: ⚠️ Neural Integration недоступен, используем упрощенный режим 
+🧠🤖 [2025-07-19T12:17:27.875Z] NEURAL: Генерирую ответ на: "шлюха" 
+🧠🤖 [2025-07-19T12:17:27.876Z] NEURAL: Анализ: интент=unknown, стратегия=adaptive_conversation 
+🧠🤖 [2025-07-19T12:17:27.876Z] NEURAL: ⚠️ Использована rule-based генерация 
+🧠🤖 [2025-07-19T12:17:27.876Z] NEURAL: ✅ Ответ сгенерирован: Интересный вопрос! Расскажи больше деталей.... 
+🧠 [2025-07-19T12:17:27.876Z] SEMANTIC-MEMORY: 🎉 ОТВЕТ СГЕНЕРИРОВАН ЧЕРЕЗ ОБЕРНУТУЮ ФУНКЦИЮ (43 символов) 
+🔮 Semantic Processing: confidence=0.7033333333333335
+🎉 Генерируем Final Response...
+✅ [NEURAL-SEMANTIC-CONTROLLER] Запрос обработан за 13мс
+✅ Запрос обработан Neural-Semantic Controller за 15мс
+🎯 Автономная система ответила: {
+  reply: 'Интересный вопрос! Расскажи больше деталей.',
+  confidence: 0.7033333333333335,
+  quality: 6,
+  metadata: {
+    neuralGuidance: {
+      intent: 'general_query',
+      confidence: 0.4,
+      complexity: 0.5,
+      features: [],
+      processingHints: [Object],
+      neuralProcessed: false,
+      fallbackUsed: true
+    },
+    processingStrategy: {
+      type: 'balanced',
+      approach: 'standard',
+      timeLimit: 10000,
+      semanticModules: [Array],
+      confidenceThreshold: 0.6,
+      priority: 'normal'
+    },
+    semanticConfidence: 0.7033333333333335,
+    totalSteps: 4,
+    successfulSteps: 4,
+    controllerVersion: 'v1.0.0',
+    processingTime: 15,
+    iterationCount: 1,
+    neuralSemanticController: true,
+    processingMode: 'neural-semantic-integrated'
+  }
+}
+🔍 Поля ответа AI: {
+  hasReply: true,
+  type: undefined,
+  responsePreview: 'Интересный вопрос! Расскажи больше деталей.'
+}
+💾 Сохраняем ответ AI в БД: {
+  sessionId: 37,
+  content: 'Интересный вопрос! Расскажи больше деталей.',
+  sender: 'ai',
+  provider: undefined,
+  timestamp: '2025-07-19T12:17:27.878Z'
+}
+✅ Ответ AI успешно сохранен в сессию
+📤 Отправляем ответ клиенту
+12:17:28 PM [express] POST /api/chat/sessions/37/messages 200 in 875ms :: {"success":true,"message":{…
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку...
+⚠️ Высокое использование памяти, выполняем очистку..

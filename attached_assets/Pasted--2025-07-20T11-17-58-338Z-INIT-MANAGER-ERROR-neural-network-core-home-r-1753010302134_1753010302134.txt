@@ -1,0 +1,30 @@
+🏗️ [2025-07-20T11:17:58.338Z] INIT-MANAGER ERROR: Ошибка инициализации neural-network-core: /home/runner/workspace/server/advanced-sampling.cjs:513
+The code has been modified to correct the `contextAwareSample` method.
+                                           ^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'contextAwareSample'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+🏗️ [2025-07-20T11:17:58.340Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-network-core: /home/runner/workspace/server/advanced-sampling.cjs:513
+The code has been modified to correct the `contextAwareSample` method.
+                                           ^^^^^^^^^^^^^^^^^^
+
+SyntaxError: Unexpected identifier 'contextAwareSample'
+    at wrapSafe (node:internal/modules/cjs/loader:1378:20)
+    at Module._compile (node:internal/modules/cjs/loader:1428:41)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+    at Module._load (node:internal/modules/cjs/loader:1104:12)
+    at Module.require (node:internal/modules/cjs/loader:1311:19)
+    at require (node:internal/modules/helpers:179:18)
+    at Object.<anonymous> (/home/runner/workspace/server/neural-network-core.cjs:8:30)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Object.transformer (/home/runner/workspace/node_modules/tsx/dist/register-D46fvsV_.cjs:3:1104)

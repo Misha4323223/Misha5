@@ -1,0 +1,30 @@
+❌ КРИТИЧЕСКАЯ ОШИБКА инициализации Neural Core: Error: vocabSize не установлен после инициализации словаря: 0
+    at BooomerangsNeuralCore.initialize (/home/runner/workspace/server/neural-network-core.cjs:166:15)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:64:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+    at async InitializationManager.initializeCriticalComponents (/home/runner/workspace/server/initialization-manager.cjs:271:26)
+    at async initializeCoreSystem (/home/runner/workspace/server/index.ts:22:29)
+    at async <anonymous> (/home/runner/workspace/server/index.ts:201:3)
+   Детали: vocabSize не установлен после инициализации словаря: 0
+   Stack: Error: vocabSize не установлен после инициализации словаря: 0
+    at BooomerangsNeuralCore.initialize (/home/runner/workspace/server/neural-network-core.cjs:166:15)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:64:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+    at async InitializationManager.initializeCriticalComponents (/home/runner/workspace/server/initialization-manager.cjs:271:26)
+    at async initializeCoreSystem (/home/runner/workspace/server/index.ts:22:29)
+    at async <anonymous> (/home/runner/workspace/server/index.ts:201:3)
+🏗️ [2025-07-23T13:01:17.182Z] INIT-MANAGER ERROR: Ошибка инициализации neural-network-core: Error: vocabSize не установлен после инициализации словаря: 0
+    at BooomerangsNeuralCore.initialize (/home/runner/workspace/server/neural-network-core.cjs:166:15)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:64:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+    at async InitializationManager.initializeCriticalComponents (/home/runner/workspace/server/initialization-manager.cjs:271:26)
+    at async initializeCoreSystem (/home/runner/workspace/server/index.ts:22:29)
+    at async <anonymous> (/home/runner/workspace/server/index.ts:201:3)
+🏗️ [2025-07-23T13:01:17.182Z] INIT-MANAGER ERROR: Критическая ошибка инициализации neural-network-core: Error: vocabSize не установлен после инициализации словаря: 0
+    at BooomerangsNeuralCore.initialize (/home/runner/workspace/server/neural-network-core.cjs:166:15)
+    at async Object.initManager.register.priority (/home/runner/workspace/server/index.ts:64:5)
+    at async InitializationManager.initialize (/home/runner/workspace/server/initialization-manager.cjs:192:20)
+    at async InitializationManager.initializeCriticalComponents (/home/runner/workspace/server/initialization-manager.cjs:271:26)
+    at async initializeCoreSystem (/home/runner/workspace/server/index.ts:22:29)
+    at async <anonymous> (/home/runner/workspace/server/index.ts:201:3)
+🏗️ [2025-07-23T13:01:17.182Z] INIT-MANAGER: Критичный компонент neural-network-core упал, система может работать нестабильно 

@@ -1,0 +1,93 @@
+import * as tf from '@tensorflow/tfjs';
+
+// Кастомный обучаемый слой Attention
+class AttentionLayer extends tf.layers.Layer {
+  constructor(config) {
+    super(config);
+    this.supportsMasking = true;
+  }
+  build(inputShape) {
+    this.W = this.addWeight('attention_weight', [inputShape[2], 1], 'float32',
+      tf.initializers.glorotUniform());
+    this.b = this.addWeight('attention_bias', [1], 'float32', tf.initializers.zeros());
+    super.build(inputShape);
+  }
+  call(inputs, kwargs) {
+    return tf.tidy(() => {
+      const timeSteps = inputs.shape[1];
+      const features = inputs.shape[2];
+      const inputs2d = inputs.reshape([-1, features]); // [batch*time, features]
+      let e = inputs2d.matMul(this.W.read()).add(this.b.read()); // [batch*time, 1]
+      e = e.reshape([-1, timeSteps]); // [batch, time]
+      const alpha = tf.softmax(e, 1); // [batch, time]
+      const alphaExp = alpha.expandDims(-1); // [batch, time, 1]
+      const context = inputs.mul(alphaExp).sum(1); // [batch, features]
+      return context;
+    });
+  }
+  computeOutputShape(inputShape) {
+    return [inputShape[0], inputShape[2]];
+  }
+  getClassName() {
+    return 'AttentionLayer';
+  }
+}
+
+function createThreeLSTMModel() {
+  const input = tf.input({shape: [128], dtype: 'int32', name: 'input_tokens'});
+
+  // Embedding слой
+  const embedding = tf.layers.embedding({
+    inputDim: 4182,
+    outputDim: 256,
+    embeddingsInitializer: 'randomUniform',
+    inputLength: 128,
+    name: 'language_embedding'
+  }).apply(input);
+
+  // Первый LSTM слой, возвращает всю последовательность
+  const lstm1 = tf.layers.lstm({
+    units: 256,
+    returnSequences: true,
+    dropout: 0.1,
+    recurrentDropout: 0.1,
+    name: 'language_lstm_1'
+  }).apply(embedding);
+
+  // Второй LSTM слой, тоже возвращает последовательность
+  const lstm2 = tf.layers.lstm({
+    units: 256,
+    returnSequences: true,
+    dropout: 0.1,
+    recurrentDropout: 0.1,
+    name: 'language_lstm_2'
+  }).apply(lstm1);
+
+  // Attention слой
+  const attention = new AttentionLayer({name: 'attention_layer'}).apply(lstm2);
+
+  // Добавляем размерность для третьего LSTM: [batch, 1, features]
+  const expandedContext = tf.layers.reshape({targetShape: [1, 256]}).apply(attention);
+
+  // Третий LSTM слой, без возвращения последовательности
+  const lstm3 = tf.layers.lstm({
+    units: 256,
+    returnSequences: false,
+    name: 'language_lstm_3'
+  }).apply(expandedContext);
+
+  // Выходной Dense слой с softmax
+  const output = tf.layers.dense({
+    units: 4182,
+    activation: 'softmax',
+    name: 'language_output'
+  }).apply(lstm3);
+
+  const model = tf.model({inputs: input, outputs: output, name: 'three_lstm_attention_model'});
+
+  model.summary();
+
+  return model;
+}
+
+export default createThreeLSTMModel;
